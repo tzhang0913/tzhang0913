@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi, I'm Tiffany Zhang! 👋
 
-<!--
-**tzhang0913/tzhang0913** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Science | Mathematics | Statistics
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a sophomore at the University of Wisconsin-Madison pursuing Data Science, Mathematics, and Statistics. I'm passionate about combining analytical thinking, technology, and creative design to solve real-world problems.
+
+## Learning
+
+- Data Visualization
+- Excel
+- Figma
+- Git and GitHub
+- HTML, CSS, and Javascript
+- Python and R
+- SQL
+- Statistical Modeling
+
+## Upcoming Projects
+
+| Project | Status |
+| --- | --- |
+| Personal Portfolio Website | In Progress |
+| Retail Sales Analytics and Forecasting | In Progress |
+| Productivity Tracker Project | In Progress |
+
+## Areas of Interest
+
+- AI Research
+- Business Intelligence
+- Data Science, Mathematics, and Statistics
+- Product Design
+- UI/UX Design
+
+## Education
+
+**University of Wisconsin-Madison**
+
+Expected Graduation: May 2029
+
+## Career Goals
+
+I'm currently seeking Summer 2027 internship opportunities in business analytics, data analytics, data science, product design, UI/UX design, or any other related fields.
+
+---
+
+Always creating, improving, and learning.
