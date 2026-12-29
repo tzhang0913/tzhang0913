@@ -4,7 +4,7 @@
 
 ## About Me
 
-I'm passionate about combining analytical thinking, technology, and creative design to solve real-world problems.
+I'm a second-year undergraduate student who's passionate about combining analytical thinking, technology, and creative design to solve real-world problems.
 
 ## Learning
 
