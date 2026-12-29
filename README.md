@@ -4,7 +4,7 @@
 
 ## About Me
 
-I'm a sophomore at the University of Wisconsin-Madison pursuing Data Science, Mathematics, and Statistics. I'm passionate about combining analytical thinking, technology, and creative design to solve real-world problems.
+I'm passionate about combining analytical thinking, technology, and creative design to solve real-world problems.
 
 ## Learning
 
@@ -41,7 +41,7 @@ Expected Graduation: May 2029
 
 ## Career Goals
 
-I'm currently seeking Summer 2027 internship opportunities in business analytics, data analytics, data science, product design, UI/UX design, or any other related fields.
+I'm currently seeking Summer 2027 internship opportunities in business analytics, data analytics, product design, UI/UX design, or any other related fields.
 
 ---
 
